@@ -22,10 +22,12 @@ app.get("/", (req, res) => {
   res.send("PlanYourFuture API Server is running!");
 });
 
+app.get("/health", (req, res) => {
+  res.json({ status: "ok", message: "Server is healthy" });
+});
+
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
 
-app.get("/health", (req, res) => {
-  res.json({ status: "ok", message: "Server is healthy" });
-});
+
