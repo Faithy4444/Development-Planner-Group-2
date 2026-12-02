@@ -8,7 +8,7 @@
     "start:prod": "node src/server.js",
     "test": "jest",
     "test:watch": "jest --watch",
-    "migrate": "node-pg-migrate -m migrations",
+    "migrate": "node-pg-migrate up -m migrations",
     "db:up": "docker-compose -f ../server/docker-compose.yaml --env-file .env up -d",
     "db:down": "docker-compose -f ../server/docker-compose.yaml --env-file .env down -v"
   },

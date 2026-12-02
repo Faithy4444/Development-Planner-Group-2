@@ -6,4 +6,10 @@ services:
       POSTGRES_PASSWORD: ${DATABASE_PASSWORD}
       POSTGRES_DB: ${DATABASE_NAME}
     ports:
-      - "5432:5432"
+      - "5433:5432"
+    volumes:
+      - planner_db_data:/var/lib/postgresql
+
+volumes:
+  planner_db_data:
+      
